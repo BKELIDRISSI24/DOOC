@@ -1,0 +1,293 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    color:#33333318;
+}
+header{
+    width:80%;
+    margin:20px auto;
+    padding: 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+    color:#19d6bd7c;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:40px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#0c0c0cc4;
+}
+
+.active{
+    color:#0206f8;
+}
+.hero{
+    width:100%;
+    margin: 50px 50px;
+    padding: 50px;
+}
+
+
+.hero h1{
+    text-align:center;
+    color:#02302af6;
+    font-size:40px;
+    font-weight:500;
+    margin-bottom:70px;
+}
+
+.descr{
+    display:flex;
+    gap:100px;
+    width: 70%;
+    margin: 0 auto;
+    margin-bottom:80px;
+
+}
+
+.text{
+    flex:1;
+}
+
+.text p{
+    line-height:2;
+    color:#070707;
+}
+.cards{
+    display:flex;
+    gap:20px;
+  
+    width: 70%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.card{
+    flex:1;
+   
+    border-radius:20px;
+    padding:20px;
+
+    color:rgb(27, 4, 2);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+.patient{
+    background:#01a088a2;
+    width: 250px;
+    height: 400px;
+    
+}
+
+.doctor{
+    background:#bbe2c267;
+}
+
+.clinic{
+    background:#b0d6c58a;
+}
+
+.card h2{
+    font-size:25px;
+    margin-bottom:30px;
+    text-align: center;
+}
+
+.card p{
+    font-size:20px;
+    line-height:1.5;
+    text-align: center;
+}
+
+.card select{
+    background:transparent;
+    border: none;
+    color: rgb(37, 17, 219);
+    text-align: center;
+    padding:10px;
+    font-size:15px;
+}
+
+.card option{
+    color:rgb(227, 9, 235);
+}
+.stats {
+    background-color: #d8f5f5;
+    padding: 60px 40px
+}
+
+.conteneur {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+.texte {
+    width: 50%;
+}
+
+.texte h2 {
+    color: #00b39b;
+    font-size: 40px;
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+
+.texte p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.cartes {
+    width: 60%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.carte {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.carte h3 {
+    color: #00b39b;
+    font-size: 28px;
+    font-weight: 300;
+    margin-bottom: 15px;
+}
+
+.carte p {
+    color: #777;
+    font-size: 14px;
+}
+.images {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background-color: #7c10a7;
+    width: 70%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.offices{
+    width:80%;
+    margin:70px auto;
+    background:#f5f5f5;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.title h2{
+    color:#00b39b;
+    font-size:42px;
+    font-weight:300;
+    margin-bottom:20px;
+}
+
+.title p{
+    color:#747474;
+    width:60%;
+    margin:auto;
+    line-height:1.8;
+    font-size:17px;
+}
+
+.photos{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.photo{
+    border-radius:10px;
+    overflow:hidden;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.photo:hover{
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.photo img{
+    width:100%;
+    display:block;
+}
+
+.photo-footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+.photo-footer h3{
+    color:#747474;
+    font-weight:500;
+}
+
+.photo-footer button{
+    background:#3d83df;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:5px;
+    font-size:12px;
+    cursor:pointer;
+}
+
+.photo-footer button:hover{
+    background:#1662c6;
+}
+
+
+@media(max-width:992px){
+
+.cards{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.title p{
+    width:90%;
+}
+
+}
+
+@media(max-width:600px){
+
+.cards{
+    grid-template-columns:1fr;
+}
+
+.title h2{
+    font-size:32px;
+}
